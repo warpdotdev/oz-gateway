@@ -47,6 +47,8 @@ Create one Slack app per configured bot.
    - `groups:history`, `im:history`, or `mpim:history` for private channels, DMs, or group DMs.
    - `channels:read` if your handler needs channel metadata.
    - `files:read` if your handler needs to view images or download files attached to Slack messages.
+   - `users:read` if your handler needs to resolve Slack user IDs to names or profile info.
+   - `links:write` if your handler posts unfurled link previews (e.g. pull request cards).
 5. In **Event Subscriptions**, enable events and set the Request URL after your gateway is reachable:
    - Local tunnel: `https://<your-tunnel-domain>/bots/<bot-name>/slack/events`
    - Deployed service: `https://<your-service-domain>/bots/<bot-name>/slack/events`
